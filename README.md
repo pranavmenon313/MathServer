@@ -141,7 +141,9 @@ urlpatterns = [
 
 ## HOMEPAGE:
 
-![Uploading Screenshot 2026-12-01 195816.png…]()
+
+<img width="1057" height="507" alt="Screenshot 2026-12-01 195816" src="https://github.com/user-attachments/assets/c1a091d6-8d40-4f65-8aec-33905381d025" />
+
 
 
 ## RESULT:
